@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Django and database
+*.sqlite3
+*.db
+media/
+staticfiles/
+
+# Frontend
+node_modules/
+dist/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backups
+.build-backups/
+# Local backup files - never upload
+*.backup*
+*backup*
+*.broken-backup
+
+# Local inspection reports
+PROJECT_AUDIT.txt
+quiz_inspection.txt
+
+# Local environment secrets
+backend/.env
+
+QUIZ_CERTIFICATE_AUDIT.txt
+
+!frontend/dist/
+!frontend/dist/**
